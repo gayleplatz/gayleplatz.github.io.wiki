@@ -3,9 +3,9 @@
 ## Spokane, WA 99207
 ## 509.270.3247  
 
-My goal is to become a professional a grant writer. This would allow me to use my writing and research skills to procure funding for the company that employees me.
+My goal is to become a professional a grant writer. This would allow me to use my writing and research skills to help organizations and companies secure necessary funding for their operations.
 
-##Work History:
+###Work History:
 
 ### Administrative Assistant/Sales Associate
 United Specialty Advertising, Spokane, WA 
