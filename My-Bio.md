@@ -8,7 +8,7 @@ I am looking forward to becoming a profession grant writer. This would allow me 
 ##Work History:
 
 _**Administrative Assistant/Sales Associate**_
-_United Specialty Advertising, Spokane, WA _
+_United Specialty Advertising, Spokane, WA_
 
 Designed art and layouts, and prepared original art for production. Monitored productions schedules and shipment of orders to ensure meeting “use” dates. Sold promotional items.
 
