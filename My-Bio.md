@@ -37,11 +37,11 @@ Spokane Community College
 Associate of Applied Science in Data Processing
 Seattle Central Community College
 
-###Languages                                                    ###Programs
-                                                          ADOBE          MICROSOFT        OTHER
-     HTML                                               Illustrator      Word             HOGAN
-     CSS                                                Photoshop        PowerPoint       HOST
-     Cobol                                              Acrobat          Excel
-                                                        InDesign         Outlook    
+###Programs                                                            
+ADOBE            MICROSOFT        OTHER                                 LANGUAGES 
+Illustrator      Word             HOGAN                                  HTML
+Photoshop        PowerPoint       HOST                                   CSS
+Acrobat          Excel                                                   Cobol
+InDesign         Outlook    
 
 References: Available upon request.
