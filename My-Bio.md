@@ -41,7 +41,7 @@ Seattle Central Community College
 ADOBE            MICROSOFT        OTHER                                 LANGUAGES 
 Illustrator      Word             HOGAN                                  HTML
 Photoshop        PowerPoint       HOST                                   CSS
-Acrobat          Excel                                                   Cobol
+Acrobat          Excel            WordPress                              Cobol
 InDesign         Outlook    
 
 References: Available upon request.
